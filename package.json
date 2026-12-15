@@ -1,0 +1,30 @@
+{
+  "name": "sites-testes",
+  "version": "1.0.0",
+  "description": "A reusable starting point for Playwright automation repositories. The authoritative, vendor-independent rules live in [`docs/ia/DOCTRINE.md`](docs/ia/DOCTRINE.md); assistant-specific files point back to that source instead of maintaining competing policies.",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "playwright test",
+    "test:dashboard": "playwright test tests/web/dashboard.spec.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BrunaMoraesR/orange-hrm-automation.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/BrunaMoraesR/orange-hrm-automation/issues"
+  },
+  "homepage": "https://github.com/BrunaMoraesR/orange-hrm-automation#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^26.6.12",
+    "dotenv": "^18.0.10"
+  }
+}
